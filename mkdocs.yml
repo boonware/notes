@@ -81,6 +81,8 @@ nav:
       - Introduction: physics/quantum_mechanics/introduction.md
       - Postulates of Quantum Mechanics: physics/quantum_mechanics/postulates_of_quantum_mechanics.md
       - Schrodinger Equation: physics/quantum_mechanics/schrodinger_equation.md
+    - Statistical Thermodynamics:
+      - Foundations: physics/statistical_thermodynamics/foundations.md
   - Quantum Computing:
     - Teleportation: quantum_computation/teleportation.md
     - Quantum Parallelism & Deutsch's Algorithm: quantum_computation/deutschs_algorithm.md
